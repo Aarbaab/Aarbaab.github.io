@@ -1,0 +1,7 @@
+Thumbs.db
+.DS_Store
+desktop.ini
+.claude/
+
+# LaTeX source and build files stay local (only the PDF in assets/ is published)
+resume/

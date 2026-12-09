@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohammed Danial Shaikh | Full Stack and AI Engineer</title>
+  <meta name="description" content="Mohammed Danial Shaikh (Danial): Full Stack and AI Engineer in Victoria, BC. I build and ship real products end to end: a live e-commerce platform and a real-time AI phone agent. Python, TypeScript, Next.js, FastAPI, LLMs, RAG. Open to work, PGWP, no sponsorship needed." />
+  <meta name="author" content="Mohammed Danial Shaikh" />
+  <meta name="theme-color" content="#0c0c10" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)" />
+
+  <!-- Open Graph / social preview.
+       These point at the live site so LinkedIn, Slack, etc. can show the preview image. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohammed Danial Shaikh | Full Stack and AI Engineer" />
+  <meta property="og:description" content="I build and ship real products end to end, from the first requirement to production. Open to work in Canada, PGWP, no sponsorship needed." />
+  <meta property="og:url" content="https://aarbaab.github.io/" />
+  <meta property="og:image" content="https://aarbaab.github.io/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Mohammed Danial Shaikh, Full Stack and AI Engineer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mohammed Danial Shaikh | Full Stack and AI Engineer" />
+  <meta name="twitter:description" content="I build and ship real products end to end, from the first requirement to production." />
+  <meta name="twitter:image" content="https://aarbaab.github.io/assets/og-image.png" />
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="assets/css/style.css?v=5" />
+
+  <!-- Set the theme before the page paints (no flash). -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+
+  <!-- ===================== Header / navigation ===================== -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">DS</span>
+        <span class="brand-name">Danial Shaikh</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M4.2 4.2l1.8 1.8M18 18l1.8 1.8M2 12h2.5M19.5 12H22M4.2 19.8 6 18M18 6l1.8-1.8"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+        </button>
+        <a class="btn btn-small btn-primary nav-resume" data-resume href="assets/Danial_Shaikh_Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="m1" d="M4 7h16"/><path class="m2" d="M4 12h16"/><path class="m3" d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="badge" id="hero-badge"><span class="pulse" aria-hidden="true"></span><span></span></p>
+          <h1 id="hero-title" class="hero-name"></h1>
+          <p class="hero-headline" id="hero-headline"></p>
+          <p class="hero-keywords" id="hero-keywords"></p>
+          <p class="hero-pitch" id="hero-pitch"></p>
+          <div class="hero-ctas" id="hero-ctas"></div>
+        </div>
+        <div class="hero-side">
+          <div class="code-card" aria-label="Profile summary" role="img" id="code-card">
+            <div class="code-top" aria-hidden="true">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="code-file">danial.ts</span>
+            </div>
+            <pre class="code-body" aria-hidden="true"><code id="code-body"></code></pre>
+          </div>
+        </div>
+      </div>
+      <div class="container">
+        <ul class="facts" id="hero-facts"></ul>
+      </div>
+      <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    </section>
+
+    <!-- ===================== About ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · About</p>
+          <h2 id="about-title">Owning things from the first conversation to production.</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text reveal" id="about-text"></div>
+          <aside class="about-side reveal" id="about-side" aria-label="Quick profile"></aside>
+        </div>
+        <ul class="principles" id="principles"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== Featured projects ===================== -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 · Featured projects</p>
+          <h2 id="projects-title">Two live products, built and shipped by me.</h2>
+          <p class="section-lead">Click through each one: try the live product, play the flow, or open “How I built it”.</p>
+        </header>
+        <div class="featured" id="featured"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Under the hood (architecture diagrams) ===================== -->
+    <section class="section" id="systems" aria-labelledby="systems-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 · Under the hood</p>
+          <h2 id="systems-title">How the things I build actually work.</h2>
+          <p class="section-lead">Pick a system, then click any box to see what it does, or press “Trace the flow” to follow a request through it.</p>
+        </header>
+        <div class="arch reveal" id="arch">
+          <div class="arch-tabs" role="tablist" aria-label="Choose a system" id="arch-tabs"></div>
+          <div class="arch-panel" role="tabpanel" id="arch-panel" tabindex="-1">
+            <div class="arch-top">
+              <div>
+                <h3 class="arch-title" id="arch-title"></h3>
+                <p class="arch-caption" id="arch-caption"></p>
+              </div>
+              <button class="btn btn-small" type="button" id="arch-play"></button>
+            </div>
+            <div class="arch-scroll">
+              <div class="arch-stage" id="arch-stage">
+                <svg class="arch-edges" id="arch-edges" aria-hidden="true"></svg>
+              </div>
+            </div>
+            <div class="arch-bottom">
+              <p class="arch-detail" id="arch-detail" aria-live="polite"></p>
+              <ul class="arch-legend" id="arch-legend"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Experience ===================== -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 · Experience</p>
+          <h2 id="experience-title">Where I've been building.</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== Research ===================== -->
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">05 · Research and publications</p>
+          <h2 id="research-title">First-author research on transparent, reproducible AI.</h2>
+        </header>
+        <ol class="pubs" id="pubs"></ol>
+      </div>
+    </section>
+
+    <!-- ===================== More projects ===================== -->
+    <section class="section section-alt" id="more-projects" aria-labelledby="more-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">06 · More projects</p>
+          <h2 id="more-title">More things I've built.</h2>
+        </header>
+        <div class="filters reveal" id="filters" role="group" aria-label="Filter projects"></div>
+        <p class="sr-only" id="filter-status" aria-live="polite"></p>
+        <ul class="grid" id="project-grid"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== Skills ===================== -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">07 · Skills</p>
+          <h2 id="skills-title">The toolbox.</h2>
+        </header>
+        <div class="skill-search reveal">
+          <label for="skill-input">Looking for a specific skill?</label>
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="skill-input" type="search" placeholder="Try “FastAPI”, “RAG” or “Docker”" autocomplete="off" />
+          </div>
+          <p class="skill-status" id="skill-status" aria-live="polite"></p>
+        </div>
+        <div class="skills" id="skills-list"></div>
+        <div class="skills-secondary" id="skills-secondary"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Education + certifications ===================== -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container two-col">
+        <div>
+          <header class="section-head reveal">
+            <p class="eyebrow">08 · Education</p>
+            <h2 id="education-title">Education.</h2>
+          </header>
+          <ul class="edu" id="edu"></ul>
+        </div>
+        <div id="certifications">
+          <header class="section-head reveal">
+            <p class="eyebrow">09 · Certifications</p>
+            <h2 id="cert-title">Certifications and languages.</h2>
+          </header>
+          <div id="certs"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <p class="eyebrow">10 · Contact</p>
+          <h2 id="contact-title"></h2>
+          <p class="contact-text" id="contact-text"></p>
+          <div class="contact-actions" id="contact-actions"></div>
+          <p class="contact-refs" id="contact-refs"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-credit"></p>
+      <ul class="footer-links" id="footer-links"></ul>
+      <a class="to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <div class="noscript">
+      <h1>Mohammed Danial Shaikh: Full Stack and AI Engineer</h1>
+      <p>This site needs JavaScript to show its content. You can reach me at
+        <a href="mailto:danialshaikh05@gmail.com">danialshaikh05@gmail.com</a> or on
+        <a href="https://www.linkedin.com/in/mohammeddanialshaikh/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.</p>
+    </div>
+  </noscript>
+
+  <!-- Bump ?v= after editing these files so browsers fetch the new version. -->
+  <script src="assets/js/data.js?v=5"></script>
+  <script src="assets/js/main.js?v=5"></script>
+</body>
+</html>
